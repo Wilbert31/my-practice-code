@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Show Single Product</title>
+</head>
+<body>
+    <h1>Name: <%= product.name %></h1>
+    <ul>
+        <li>$<%= product.price %></li>
+        <li><a href="/products?category=<%= product.category %>"><%= product.category %></a></li>
+    </ul>
+
+    <h3><a href="/products">All Products</a></h3>
+</body>
+</html>
